@@ -1,0 +1,75 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+ 
+@import "nativewind/theme";
+
+@theme {
+  --font-Jakarta: "Jakarta", sans-serif;
+  --font-JakartaRegular: "Jakarta", sans-serif;
+  --font-JakartaBold: "Jakarta-Bold", sans-serif;
+  --font-JakartaExtraBold: "Jakarta-ExtraBold", sans-serif;
+  --font-JakartaExtraLight: "Jakarta-ExtraLight", sans-serif;
+  --font-JakartaLight: "Jakarta-Light", sans-serif;
+  --font-JakartaMedium: "Jakarta-Medium", sans-serif;
+  --font-JakartaSemiBold: "Jakarta-SemiBold", sans-serif;
+
+  --color-primary-100: #F5F8FF;
+  --color-primary-200: #EBF4FF;
+  --color-primary-300: #C3D9FF;
+  --color-primary-400: #9BBFFF;
+  --color-primary-500: #0286FF;
+  --color-primary-600: #6A85E6;
+  --color-primary-700: #475A99;
+  --color-primary-800: #364573;
+  --color-primary-900: #242B4D;
+
+  --color-secondary-100: #F8F8F8;
+  --color-secondary-200: #F1F1F1;
+  --color-secondary-300: #D9D9D9;
+  --color-secondary-400: #C2C2C2;
+  --color-secondary-500: #AAAAAA;
+  --color-secondary-600: #999999;
+  --color-secondary-700: #666666;
+  --color-secondary-800: #4D4D4D;
+  --color-secondary-900: #333333;
+
+  --color-success-100: #F0FFF4;
+  --color-success-200: #C6F6D5;
+  --color-success-300: #9AE6B4;
+  --color-success-400: #68D391;
+  --color-success-500: #38A169;
+  --color-success-600: #2F855A;
+  --color-success-700: #276749;
+  --color-success-800: #22543D;
+  --color-success-900: #1C4532;
+
+  --color-danger-100: #FFF5F5;
+  --color-danger-200: #FED7D7;
+  --color-danger-300: #FEB2B2;
+  --color-danger-400: #FC8181;
+  --color-danger-500: #F56565;
+  --color-danger-600: #E53E3E;
+  --color-danger-700: #C53030;
+  --color-danger-800: #9B2C2C;
+  --color-danger-900: #742A2A;
+
+  --color-warning-100: #FFFBEB;
+  --color-warning-200: #FEF3C7;
+  --color-warning-300: #FDE68A;
+  --color-warning-400: #FACC15;
+  --color-warning-500: #EAB308;
+  --color-warning-600: #CA8A04;
+  --color-warning-700: #A16207;
+  --color-warning-800: #854D0E;
+  --color-warning-900: #713F12;
+
+  --color-general-100: #CED1DD;
+  --color-general-200: #858585;
+  --color-general-300: #EEEEEE;
+  --color-general-400: #0CC25F;
+  --color-general-500: #F6F8FA;
+  --color-general-600: #E6F3FF;
+  --color-general-700: #EBEBEB;
+  --color-general-800: #ADADAD;
+}
